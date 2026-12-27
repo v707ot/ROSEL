@@ -1,0 +1,1 @@
+Flash 198 / 1024 bytes. GPIO trace (2233 writes) OK. Delay subroutine skipped. Continuous active-low. SW1 cuts system supply. No hardware testing.

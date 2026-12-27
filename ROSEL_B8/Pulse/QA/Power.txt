@@ -1,0 +1,1 @@
+Pulse B8. XML to pad comparison: 94 unique pins. OK. KLS7-TS4407: 1/2 input, 3/4 VSYS, momentary. U1 and all 16 animation LEDs fed from VSYS. Primary cell. No VBUS or charger. ISP only with cell removed. Topology only, no hardware testing.
