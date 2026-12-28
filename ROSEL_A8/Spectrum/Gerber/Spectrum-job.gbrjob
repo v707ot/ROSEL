@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.8"
     },
-    "CreationDate": "2026-12-28T00:42:49+05:00"
+    "CreationDate": "2026-12-28T19:22:31+05:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "Spectrum",
       "GUID": "53706563-7472-4756-9d2e-6b696361645f",
-      "Revision": "rev?"
+      "Revision": "A8"
     },
     "Size": {
       "X": 51.9324,

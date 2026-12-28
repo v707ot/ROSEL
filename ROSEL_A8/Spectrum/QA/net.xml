@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>../Spectrum.kicad_sch</source>
-    <date>2026-12-28T00:42:40</date>
+    <source>ROSEL_A8/Spectrum/Spectrum.kicad_sch</source>
+    <date>2026-12-28T19:22:30</date>
     <tool>Eeschema 10.0.8</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -1639,7 +1639,7 @@
       </units>
     </comp>
     <comp ref="SW1">
-      <value>KLS7-TS4407-1.5-180</value>
+      <value>DS1040-01RN</value>
       <footprint>ROSEL:SW</footprint>
       <fields>
         <field name="Footprint">ROSEL:SW</field>
@@ -1656,8 +1656,6 @@
           <pins>
             <pin num="1"/>
             <pin num="2"/>
-            <pin num="4"/>
-            <pin num="3"/>
           </pins>
         </unit>
       </units>
@@ -2050,10 +2048,8 @@
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="1" type="passive"/>
-        <pin num="2" name="2" type="passive"/>
-        <pin num="3" name="3" type="power_out"/>
-        <pin num="4" name="4" type="passive"/>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="power_out"/>
       </pins>
     </libpart>
     <libpart lib="ROSEL" part="TP">
@@ -2331,8 +2327,7 @@
     </net>
     <net code="45" name="POWER" class="Default">
       <node ref="Q3" pin="3" pinfunction="D_3" pintype="passive"/>
-      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
     </net>
     <net code="46" name="PROG" class="Default">
       <node ref="R25" pin="1" pintype="passive"/>
@@ -2388,8 +2383,7 @@
       <node ref="D9" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="R21" pin="2" pintype="passive"/>
       <node ref="R31" pin="1" pintype="passive"/>
-      <node ref="SW1" pin="3" pinfunction="3_3" pintype="power_out"/>
-      <node ref="SW1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="power_out"/>
       <node ref="TP2" pin="1" pintype="passive"/>
       <node ref="U1" pin="8" pinfunction="VCC_8" pintype="power_in"/>
     </net>

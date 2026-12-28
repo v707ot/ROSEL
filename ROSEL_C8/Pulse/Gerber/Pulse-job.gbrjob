@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.8"
     },
-    "CreationDate": "2026-12-28T08:51:52+05:00"
+    "CreationDate": "2026-12-28T19:22:59+05:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "Pulse",
       "GUID": "50756c73-652e-46b6-9963-61645f706362",
-      "Revision": "rev?"
+      "Revision": "C8"
     },
     "Size": {
       "X": 45.0515,

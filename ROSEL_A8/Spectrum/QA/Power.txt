@@ -1,1 +1,1 @@
-Spectrum A8. XML to pad comparison: 187 unique pins. OK. KLS7-TS4407: 1/2 input, 3/4 VSYS, momentary. U1 and all 24 animation LEDs fed from VSYS. U2 and D21/D22 supplied from VBUS. OK. R25 = 30k. Target 50mA (Rev 2.4 table). Topology only, no hardware testing.
+A8 Spectrum / SW1 DS1040-01RN / 1 = POWER, 2 = VSYS. ON замыкает контакты, OFF размыкает. Проверены XML, DRC и соответствие схеме. Испытания на образце не проводились.

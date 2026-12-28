@@ -1,5 +1,5 @@
 Drill report for Pulse.kicad_pcb
-Created on 2026-12-28T08:51:53
+Created on 2026-12-28T19:23:36
 
 Copper Layer Stackup:
     =============================================================
@@ -10,9 +10,10 @@ Copper Layer Stackup:
 Drill file 'Pulse-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.350mm  0.0138"  (71 holes))
+    T1  0.350mm  0.0138"  (70 holes))
+    T2  0.970mm  0.0382"  (2 holes))
 
-    Total plated holes count 71
+    Total plated holes count 72
 
 
 Drill file 'Pulse-NPTH.drl' contains

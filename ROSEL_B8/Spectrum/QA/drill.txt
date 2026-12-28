@@ -1,5 +1,5 @@
 Drill report for Spectrum.kicad_pcb
-Created on 2026-12-28T00:40:47
+Created on 2026-12-28T19:23:36
 
 Copper Layer Stackup:
     =============================================================
@@ -10,9 +10,10 @@ Copper Layer Stackup:
 Drill file 'Spectrum-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.350mm  0.0138"  (65 holes))
+    T1  0.350mm  0.0138"  (64 holes))
+    T2  0.970mm  0.0382"  (2 holes))
 
-    Total plated holes count 65
+    Total plated holes count 66
 
 
 Drill file 'Spectrum-NPTH.drl' contains

@@ -1,5 +1,5 @@
 Drill report for Orbit.kicad_pcb
-Created on 2026-12-28T08:51:56
+Created on 2026-12-28T19:23:36
 
 Copper Layer Stackup:
     =============================================================
@@ -10,9 +10,10 @@ Copper Layer Stackup:
 Drill file 'Orbit-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.350mm  0.0138"  (86 holes))
+    T1  0.350mm  0.0138"  (85 holes))
+    T2  0.970mm  0.0382"  (2 holes))
 
-    Total plated holes count 86
+    Total plated holes count 87
 
 
 Drill file 'Orbit-NPTH.drl' contains

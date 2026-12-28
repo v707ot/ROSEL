@@ -1,1 +1,1 @@
-Pulse C8. ERC, DRC and schematic parity checked. Matched 96 unique pins between KiCad XML and PCB pads. 41 components matched to GLB, 94 top paste apertures. SW1 switches CELL_3V to VSYS. All LED anodes on VSYS. 4 separate sinks, 4 LEDs per sink, 3.3k per LED. SN74HC14DR, no ISP, USB or charger. Geometry and topology checks only. Test brightness, timing, current and cell retention on hardware.
+C8 Pulse / SW1 DS1040-01RN / 1 = CELL_3V, 2 = VSYS. ON замыкает контакты, OFF размыкает. Проверены XML, DRC и соответствие схеме. Испытания на образце не проводились.
