@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "ROSEL")(type "KiCad")(uri "${KIPRJMOD}/ROSEL.pretty")(options "")(descr "KiCad 10 / ROSEL local")))

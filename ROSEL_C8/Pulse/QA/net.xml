@@ -1,0 +1,1250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>../Pulse.kicad_sch</source>
+    <date>2026-12-28T08:51:46</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>РОСЭЛ • Пульс</title>
+        <company>АО БПО Прогресс</company>
+        <rev>C8</rev>
+        <date>2026-12-28</date>
+        <source>Pulse.kicad_sch</source>
+        <comment number="1" value="ЯИНТ.РСЛ.021 Э3"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="BT1">
+      <value>CR2032 TAB</value>
+      <footprint>ROSEL:BAT</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:BAT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="BAT" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b97c09f-37f9-59e8-9f85-9b341bc10d90</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>100n</value>
+      <footprint>ROSEL:C</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:C</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="C" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a83126de-9846-5bf6-8357-87dd3512ff9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>1u/10V</value>
+      <footprint>ROSEL:CB</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:CB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="CB" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e2bdc75c-28cf-5ec5-86fd-0c1ae93bd02c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>1u/10V</value>
+      <footprint>ROSEL:C</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:C</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="C" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>78f6c5c7-3387-582c-9178-5237f29a3692</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b9f7dda0-bc0a-5415-a7ab-7c98738e3100</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d7a2b01-cbfb-5b0a-8ef1-3fb2c6a503b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d6860c6-b294-56b0-b17a-488db65a89e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ff3ed48-8f52-5b7c-9a09-e33455dde915</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>acad2909-c719-5274-b370-e66c7065ed8d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7f868f72-a4ba-5ed5-a884-d9843e897b33</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69519d7f-8e60-563e-b01a-13d31e9a1762</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a84d90f3-02f7-5354-b654-771e500d6ed0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D41">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f7e5ada1-7c71-5812-9094-22b23c2e8ea6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D42">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b05cb2d-87ad-510e-a8df-3df626ad7951</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D43">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ead8f1c3-0bed-5551-a6f3-d9fd7c17b28e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D44">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e29271f-b753-5a14-9433-479a42997b51</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D45">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>588721e1-fb6c-5f14-b5bd-e3b202fa2252</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D46">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b0588fb-8f48-5e00-8dbd-b1d22afaf242</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D47">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a1f7ffe-fef6-5d3f-a71c-a5d7238117d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D48">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f5b5270b-597c-5ec3-a6e9-2cb4cea9ec0b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>RING</value>
+      <footprint>ROSEL:K</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:K</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="K" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>15b9d9b9-c5c7-5e7d-a491-9cdfa2554da3</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>33ffac83-9b33-5f38-a6f3-098fce651ea0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>488857ef-692f-5c00-8eae-901a40ea4a69</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8769bd7d-deee-5fc7-be8e-691cb4bd2b4c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42b1440a-70a3-5048-a21f-d187a095a9de</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a2b5f31d-87d3-5f32-9965-1884b7e5de17</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>16cac298-3916-50d5-bb71-40d6e8b784f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2db399e3-6024-5ca9-a9c7-b2dd1cd0bfa7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9f2e87f2-5af3-5299-a842-757f581a3f55</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>470k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>15b45c66-14e2-5153-ae90-881797847447</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>10k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a876a5f3-e595-56d9-8952-c175944b8bf4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>47k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e33c9d16-85de-59ad-95f0-65bec9700ba4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d83f73f-126a-5dfb-8165-5368c998283f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2a205fff-0204-5671-a57c-33f895b2e68c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R43">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c8fc23ad-c086-5ff1-ab63-6ffff6112a8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R44">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b756c7e-1f38-5f9d-a7d0-d2962451115e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R45">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>458aa109-2232-5f76-b3fe-5e9cacc16922</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R46">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b959ddfa-9835-56e1-b50a-8a5ea637986f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R47">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8cc11228-6866-54be-9f86-8ac631d59523</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R48">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57c4b8c8-418b-5ee5-be20-ad46036a01df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>KLS7-TS4407-1.5-180</value>
+      <footprint>ROSEL:SW</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:SW</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="SW" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1ede801-7840-5461-8629-0156816cf95a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>SN74HC14DR</value>
+      <footprint>ROSEL:INV</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:INV</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="INV" description=""/>
+      <property name="Sheetname" value="Pulse"/>
+      <property name="Sheetfile" value="Pulse.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e9377b9b-b95f-566f-8615-586d1ffe96ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="14"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="7"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ROSEL" part="BAT">
+      <fields>
+        <field name="Reference">BT</field>
+        <field name="Value">BAT</field>
+        <field name="Footprint">ROSEL:BAT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="power_out"/>
+        <pin num="2" name="-" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">ROSEL:C</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="CB">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CB</field>
+        <field name="Footprint">ROSEL:CB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="G">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">G</field>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="INV">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">INV</field>
+        <field name="Footprint">ROSEL:INV</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1Y" type="output"/>
+        <pin num="3" name="2A" type="input"/>
+        <pin num="4" name="2Y" type="output"/>
+        <pin num="5" name="3A" type="input"/>
+        <pin num="6" name="3Y" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="4Y" type="output"/>
+        <pin num="9" name="4A" type="input"/>
+        <pin num="10" name="5Y" type="output"/>
+        <pin num="11" name="5A" type="input"/>
+        <pin num="12" name="6Y" type="output"/>
+        <pin num="13" name="6A" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="K">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">K</field>
+        <field name="Footprint">ROSEL:K</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="ROSEL" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="SW">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW</field>
+        <field name="Footprint">ROSEL:SW</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="power_out"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="Y">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Y</field>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ROSEL">
+      <uri>${KIPRJMOD}/ROSEL.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="CELL_3V" class="Default">
+      <node ref="BT1" pin="1" pinfunction="+_1" pintype="power_out"/>
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="2" name="G1" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R41" pin="2" pintype="passive"/>
+      <node ref="R45" pin="2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="3Y_6" pintype="output"/>
+    </net>
+    <net code="3" name="G2" class="Default">
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R42" pin="2" pintype="passive"/>
+      <node ref="R46" pin="2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="4Y_8" pintype="output"/>
+    </net>
+    <net code="4" name="G3" class="Default">
+      <node ref="R44" pin="2" pintype="passive"/>
+      <node ref="R48" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="5Y_10" pintype="output"/>
+    </net>
+    <net code="5" name="G4" class="Default">
+      <node ref="R43" pin="2" pintype="passive"/>
+      <node ref="R47" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="6Y_12" pintype="output"/>
+    </net>
+    <net code="6" name="GND" class="Default">
+      <node ref="BT1" pin="2" pinfunction="-_2" pintype="power_out"/>
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="GND_7" pintype="power_in"/>
+    </net>
+    <net code="7" name="K01" class="Default">
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="K02" class="Default">
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="K03" class="Default">
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="K04" class="Default">
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="K05" class="Default">
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="K06" class="Default">
+      <node ref="D6" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="13" name="K07" class="Default">
+      <node ref="D7" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+    </net>
+    <net code="14" name="K08" class="Default">
+      <node ref="D8" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="K41" class="Default">
+      <node ref="D41" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R41" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="K42" class="Default">
+      <node ref="D42" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R42" pin="1" pintype="passive"/>
+    </net>
+    <net code="17" name="K43" class="Default">
+      <node ref="D43" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R43" pin="1" pintype="passive"/>
+    </net>
+    <net code="18" name="K44" class="Default">
+      <node ref="D44" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R44" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="K45" class="Default">
+      <node ref="D45" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R45" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="K46" class="Default">
+      <node ref="D46" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R46" pin="1" pintype="passive"/>
+    </net>
+    <net code="21" name="K47" class="Default">
+      <node ref="D47" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R47" pin="1" pintype="passive"/>
+    </net>
+    <net code="22" name="K48" class="Default">
+      <node ref="D48" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R48" pin="1" pintype="passive"/>
+    </net>
+    <net code="23" name="PH_A" class="Default">
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="1Y_2" pintype="output"/>
+      <node ref="U1" pin="3" pinfunction="2A_3" pintype="input"/>
+      <node ref="U1" pin="5" pinfunction="3A_5" pintype="input"/>
+      <node ref="U1" pin="9" pinfunction="4A_9" pintype="input"/>
+    </net>
+    <net code="24" name="PH_B" class="Default">
+      <node ref="U1" pin="11" pinfunction="5A_11" pintype="input"/>
+      <node ref="U1" pin="13" pinfunction="6A_13" pintype="input"/>
+      <node ref="U1" pin="4" pinfunction="2Y_4" pintype="output"/>
+    </net>
+    <net code="25" name="RC" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+    </net>
+    <net code="26" name="TIME" class="Default">
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="27" name="VSYS" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D41" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D42" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D43" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D44" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D45" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D46" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D47" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D48" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D6" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D7" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D8" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="3" pinfunction="3_3" pintype="power_out"/>
+      <node ref="SW1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="VCC_14" pintype="power_in"/>
+    </net>
+  </nets>
+</export>
