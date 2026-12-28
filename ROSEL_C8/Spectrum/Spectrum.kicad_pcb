@@ -7,6 +7,7 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block (title "Плата печатная «Спектр»") (rev "C8") (company "АО БПО Прогресс") (comment 1 "ЯИНТ.758764.009") (comment 2 "Изделие ЯИНТ.676634.009"))
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
