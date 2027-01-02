@@ -1,0 +1,246 @@
+** Drc report for test.kicad_pcb **
+** Created on 2027-01-02T10:50:42 **
+** Report includes: Errors, Warnings **
+
+** Found 76 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(154.7330 mm, 88.0336 mm): Footprint OR24
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(144.1645 mm, 92.0536 mm): Footprint OC3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(167.9596 mm, 96.3401 mm): Footprint OD44
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(161.8597 mm, 91.2763 mm): Footprint OR43
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(169.1684 mm, 99.8507 mm): Footprint OD6
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(133.8511 mm, 110.2536 mm): Footprint OQ2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(138.0767 mm, 88.9508 mm): Footprint OR3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(164.1797 mm, 94.0254 mm): Footprint OR5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(166.2641 mm, 112.9122 mm): Footprint OR45
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(129.9172 mm, 100.4230 mm): Footprint OR1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(155.6136 mm, 93.7600 mm): Footprint OQ3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(133.8672 mm, 106.2397 mm): Footprint OQ1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(133.6102 mm, 91.7912 mm): Footprint OR42
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(141.3715 mm, 84.9644 mm): Footprint OD21
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(161.7969 mm, 118.7718 mm): Footprint OR46
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(128.8471 mm, 105.0036 mm): Footprint OH3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(143.3111 mm, 119.2436 mm): Footprint OTP2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(148.5011 mm, 85.4036 mm): Footprint OJ1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(155.9401 mm, 85.0909 mm): Footprint OD22
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(163.8011 mm, 103.9036 mm): Footprint OSW1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(131.0158 mm, 112.7885 mm): Footprint OR48
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(135.2053 mm, 118.7718 mm): Footprint OR47
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(159.0904 mm, 121.2206 mm): Footprint OR9
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(164.2223 mm, 116.0245 mm): Footprint OR8
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(141.3111 mm, 123.2436 mm): Footprint OTP5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(167.9596 mm, 113.6671 mm): Footprint OD45
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(140.0312 mm, 86.7235 mm): Footprint OR26
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(127.8338 mm, 110.1565 mm): Footprint OD12
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(169.1684 mm, 110.1565 mm): Footprint OD7
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(163.2973 mm, 89.6817 mm): Footprint OD43
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(133.4899 mm, 89.4611 mm): Footprint OD42
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(134.7860 mm, 98.7099 mm): Footprint OR32
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(141.3111 mm, 119.2436 mm): Footprint OTP1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(167.3986 mm, 100.2919 mm): Footprint OR6
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(136.5449 mm, 87.1270 mm): Footprint OD3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(136.2396 mm, 96.6583 mm): Footprint OR35
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(139.2794 mm, 96.6579 mm): Footprint OR25
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(128.8929 mm, 96.6029 mm): Footprint OD41
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(142.3211 mm, 88.0336 mm): Footprint OR23
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(127.7922 mm, 100.0175 mm): Footprint OD1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(157.0230 mm, 87.8696 mm): Footprint OR27
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(138.9615 mm, 93.1482 mm): Footprint OU2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(129.0426 mm, 113.6671 mm): Footprint OD48
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(163.2973 mm, 120.3255 mm): Footprint OD46
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(167.3986 mm, 109.7153 mm): Footprint OR7
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(136.9003 mm, 122.8673 mm): Footprint OD10
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(137.9711 mm, 113.3536 mm): Footprint OR34
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(133.6998 mm, 96.2000 mm): Footprint OC4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(134.9711 mm, 102.7597 mm): Footprint OU3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(132.8225 mm, 115.9818 mm): Footprint OR11
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(144.3211 mm, 116.6792 mm): Footprint OR21
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(160.1885 mm, 87.0061 mm): Footprint OD4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(152.5411 mm, 125.0536 mm): Footprint OC1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(160.1019 mm, 122.8673 mm): Footprint OD9
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(152.5850 mm, 119.3674 mm): Footprint OC2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(163.5011 mm, 110.0536 mm): Footprint OR31
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(165.9490 mm, 92.7864 mm): Footprint OD5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(132.9011 mm, 100.2498 mm): Footprint OR33
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(137.8260 mm, 98.3837 mm): Footprint OC5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(141.3111 mm, 121.2436 mm): Footprint OTP3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(143.3111 mm, 123.2436 mm): Footprint OTP6
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(155.0011 mm, 91.2400 mm): Footprint OR28
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(165.9864 mm, 97.2187 mm): Footprint OR44
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(129.9296 mm, 109.6340 mm): Footprint OR12
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(138.0767 mm, 121.0558 mm): Footprint OR10
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(131.8141 mm, 94.3816 mm): Footprint OR2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(143.3111 mm, 121.2436 mm): Footprint OTP4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(148.5011 mm, 122.1392 mm): Footprint OU1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(165.9490 mm, 117.2208 mm): Footprint OD8
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(158.8626 mm, 90.0979 mm): Footprint OR4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(156.3199 mm, 116.1024 mm): Footprint OR22
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(133.7049 mm, 120.3255 mm): Footprint OD47
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(130.9118 mm, 97.4303 mm): Footprint OR41
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(131.0532 mm, 117.2208 mm): Footprint OD11
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(130.3942 mm, 93.3413 mm): Footprint OD2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'A8'
+    Local override; warning
+    @(148.5011 mm, 105.0036 mm): Footprint OBT1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

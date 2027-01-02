@@ -1,0 +1,2 @@
+Pins 330 / pads including paste 332 / tol 0.001 mm
+Project links: 8, errors: 0

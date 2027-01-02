@@ -1,0 +1,1615 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>ROSEL_C8/Spectrum/Spectrum.kicad_sch</source>
+    <date>2027-01-01T23:07:14</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>РОСЭЛ • Спектр</title>
+        <company>АО БПО Прогресс</company>
+        <rev>C8</rev>
+        <date>2026-12-28</date>
+        <source>Spectrum.kicad_sch</source>
+        <comment number="1" value="ЯИНТ.676634.009 Э3"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="BT1">
+      <value>CR2032 TAB</value>
+      <footprint>ROSEL:BAT</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:BAT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="BAT" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ffd0c83-c742-5910-a768-9b9a580c3e67</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>100n</value>
+      <footprint>ROSEL:C</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:C</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="C" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>44227912-2a44-5ebc-85e4-9b4474de7413</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>1u/10V</value>
+      <footprint>ROSEL:CB</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:CB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="CB" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae678779-2b7a-5287-9386-0b1d8cf1f75f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>1u/10V</value>
+      <footprint>ROSEL:C</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:C</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="C" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>032c7b93-5702-5d21-a21e-6de786130921</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c9a433e-0e98-5a6a-a42a-e2181fa3e616</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e09e7ff-5e45-5fe4-875c-83b8f99cdaa1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a4147b0f-40d4-586f-a761-dae6457368fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10094a12-ebd0-5bba-9370-a2b9029ef9a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8e62f200-d0f7-5f2c-815d-6c7b154ce394</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>499e5b40-b2e5-588e-b9e1-eb26d7cdc613</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63978222-0409-5172-9c0e-49f4b03bb5b0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae1e9f68-41d0-5601-9e9c-4071b84fec6f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D9">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>de76f484-636b-544a-bce7-d7af80387833</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D10">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d597bf1e-5b04-5ad2-86e7-9838f3d625c2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D11">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10ec0189-f2e4-50b6-8a08-3744a8254449</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D12">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a13c5df-721e-5e94-821d-54b0b8ab1a95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D13">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b25320b-3770-5ada-afe7-15c0c056621b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D14">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1670456f-d17e-571f-9303-3578474f539b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D15">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2e9204cc-1f48-5351-be5b-e45dcf90fa0a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D16">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e6446084-f012-5ffa-86aa-e3c33d65bf7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D41">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a74d0b67-47bc-5458-b120-827ed6e0d7dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D42">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7745e8e-8671-5527-9c8c-df8c90531260</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D43">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0492bc60-7e58-550c-b5fa-2e855d4fbcc0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D44">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb69da88-10dc-54cd-b337-02a150ee1857</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D45">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0400c08a-c576-577c-9faa-72dd4a9ac8f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D46">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb65b98e-5a51-54cd-a688-8ea6cb784a14</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D47">
+      <value>KPT-2012SYC</value>
+      <footprint>ROSEL:Y</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="Y" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4bb83fd4-d11e-5d36-8bde-e67eb61b9626</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D48">
+      <value>KP-2012SGC</value>
+      <footprint>ROSEL:G</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="G" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da827211-0744-58fa-afe5-9299c2ae4926</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4fdfb0cd-70b0-503f-b79e-34fc6aa45689</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8fb230bf-7755-5124-8ace-630fb034b7c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5fb040f9-531a-5843-a301-7b640b7e7e48</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1cdd7b2-fdb3-5212-ae65-babd43fe1258</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4f2258bc-f6fa-5d79-95ee-b2befd01bc14</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62fe4712-1ce2-5079-984f-a7eaa13da0b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3785e789-e4c6-53b5-abc9-ab3569287e28</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce0306ab-1294-526e-a569-b25c394762ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db4dd59b-678c-5cb3-a013-aa6b3a09e160</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>447cf945-807a-54d2-b6af-69c148ed44e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb91958d-b46c-533f-ad2a-a90ad903be81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a834958b-bd0c-52b0-9b80-9f09f1012902</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e7d05a7-aafb-5adc-aeaa-55ebd048633b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cbb0ffe2-f864-5e10-95d7-7723ee6f1043</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b000e6bf-d533-58f5-b9c2-8c9d54cdd128</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>45360379-256c-5640-afd5-3da68a7922e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>470k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>326c74ac-b3f5-5d59-b098-f9d91f2f8721</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>10k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>01596ab4-86e1-549f-882c-9b1b1d7e015f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>47k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0437b54e-3c8f-5518-a619-08f1931d0b42</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>615e6157-30f7-53bc-b7c8-f154a9a5ab3a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>53180a06-449a-529b-bb9e-e1174ba3f1e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R43">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>262194fd-ca76-552b-8585-2dbf32d5afc8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R44">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a1cd243b-0781-5076-85fc-c04f0f4c7282</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R45">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ab205b9-a3e7-5c54-94ca-02e38c111d9a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R46">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d462611f-287b-5d3e-8520-bdf9391b5acf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R47">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c94c8f7e-a976-54fa-930f-886fe00f6cbf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R48">
+      <value>3.3k</value>
+      <footprint>ROSEL:R</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="R" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a741111b-33e9-548a-86f3-afcae5e10aa1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>DS1040-01RN</value>
+      <footprint>ROSEL:SW</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:SW</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="SW" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>830171d6-cd37-58c6-a396-eaef6535ef7f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>SN74HC14DR</value>
+      <footprint>ROSEL:INV</footprint>
+      <fields>
+        <field name="Footprint">ROSEL:INV</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ROSEL" part="INV" description=""/>
+      <property name="Sheetname" value="Spectrum"/>
+      <property name="Sheetfile" value="Spectrum.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>65749ff1-b3fc-5471-9cbe-341e8e1efed9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="14"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="7"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ROSEL" part="BAT">
+      <fields>
+        <field name="Reference">BT</field>
+        <field name="Value">BAT</field>
+        <field name="Footprint">ROSEL:BAT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="power_out"/>
+        <pin num="2" name="-" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">ROSEL:C</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="CB">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CB</field>
+        <field name="Footprint">ROSEL:CB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="G">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">G</field>
+        <field name="Footprint">ROSEL:G</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="INV">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">INV</field>
+        <field name="Footprint">ROSEL:INV</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1Y" type="output"/>
+        <pin num="3" name="2A" type="input"/>
+        <pin num="4" name="2Y" type="output"/>
+        <pin num="5" name="3A" type="input"/>
+        <pin num="6" name="3Y" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="4Y" type="output"/>
+        <pin num="9" name="4A" type="input"/>
+        <pin num="10" name="5Y" type="output"/>
+        <pin num="11" name="5A" type="input"/>
+        <pin num="12" name="6Y" type="output"/>
+        <pin num="13" name="6A" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">ROSEL:R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="SW">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW</field>
+        <field name="Footprint">ROSEL:SW</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="ROSEL" part="Y">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Y</field>
+        <field name="Footprint">ROSEL:Y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ROSEL">
+      <uri>${KIPRJMOD}/ROSEL.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="CELL_3V" class="Default">
+      <node ref="BT1" pin="1" pinfunction="+_1" pintype="power_out"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="G1" class="Default">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R41" pin="2" pintype="passive"/>
+      <node ref="R42" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="3Y_6" pintype="output"/>
+    </net>
+    <net code="3" name="G2" class="Default">
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R47" pin="2" pintype="passive"/>
+      <node ref="R48" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="4Y_8" pintype="output"/>
+    </net>
+    <net code="4" name="G3" class="Default">
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R43" pin="2" pintype="passive"/>
+      <node ref="R45" pin="2" pintype="passive"/>
+      <node ref="R46" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="5Y_10" pintype="output"/>
+    </net>
+    <net code="5" name="G4" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R44" pin="2" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="6Y_12" pintype="output"/>
+    </net>
+    <net code="6" name="GND" class="Default">
+      <node ref="BT1" pin="2" pinfunction="-_2" pintype="power_out"/>
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="GND_7" pintype="power_in"/>
+    </net>
+    <net code="7" name="K01" class="Default">
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="K02" class="Default">
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="K03" class="Default">
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="K04" class="Default">
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="K05" class="Default">
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="K06" class="Default">
+      <node ref="D6" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="13" name="K07" class="Default">
+      <node ref="D7" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+    </net>
+    <net code="14" name="K08" class="Default">
+      <node ref="D8" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="K09" class="Default">
+      <node ref="D9" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="K10" class="Default">
+      <node ref="D10" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+    </net>
+    <net code="17" name="K11" class="Default">
+      <node ref="D11" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="18" name="K12" class="Default">
+      <node ref="D12" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="K13" class="Default">
+      <node ref="D13" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="K14" class="Default">
+      <node ref="D14" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+    </net>
+    <net code="21" name="K15" class="Default">
+      <node ref="D15" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+    </net>
+    <net code="22" name="K16" class="Default">
+      <node ref="D16" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+    </net>
+    <net code="23" name="K41" class="Default">
+      <node ref="D41" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R41" pin="1" pintype="passive"/>
+    </net>
+    <net code="24" name="K42" class="Default">
+      <node ref="D42" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R42" pin="1" pintype="passive"/>
+    </net>
+    <net code="25" name="K43" class="Default">
+      <node ref="D43" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R43" pin="1" pintype="passive"/>
+    </net>
+    <net code="26" name="K44" class="Default">
+      <node ref="D44" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R44" pin="1" pintype="passive"/>
+    </net>
+    <net code="27" name="K45" class="Default">
+      <node ref="D45" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R45" pin="1" pintype="passive"/>
+    </net>
+    <net code="28" name="K46" class="Default">
+      <node ref="D46" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R46" pin="1" pintype="passive"/>
+    </net>
+    <net code="29" name="K47" class="Default">
+      <node ref="D47" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R47" pin="1" pintype="passive"/>
+    </net>
+    <net code="30" name="K48" class="Default">
+      <node ref="D48" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R48" pin="1" pintype="passive"/>
+    </net>
+    <net code="31" name="PH_A" class="Default">
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="1Y_2" pintype="output"/>
+      <node ref="U1" pin="3" pinfunction="2A_3" pintype="input"/>
+      <node ref="U1" pin="5" pinfunction="3A_5" pintype="input"/>
+      <node ref="U1" pin="9" pinfunction="4A_9" pintype="input"/>
+    </net>
+    <net code="32" name="PH_B" class="Default">
+      <node ref="U1" pin="11" pinfunction="5A_11" pintype="input"/>
+      <node ref="U1" pin="13" pinfunction="6A_13" pintype="input"/>
+      <node ref="U1" pin="4" pinfunction="2Y_4" pintype="output"/>
+    </net>
+    <net code="33" name="RC" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+    </net>
+    <net code="34" name="TIME" class="Default">
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="35" name="VSYS" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D10" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D11" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D12" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D13" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D14" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D15" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D16" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D41" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D42" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D43" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D44" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D45" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D46" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D47" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D48" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D6" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D7" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D8" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D9" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="power_out"/>
+      <node ref="U1" pin="14" pinfunction="VCC_14" pintype="power_in"/>
+    </net>
+  </nets>
+</export>

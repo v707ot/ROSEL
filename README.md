@@ -2,6 +2,10 @@
 
 ![Девять плат с DS1040-01RN](docs/images/ROSEL_DS1040.jpg)
 
+**[Проекты Altium Designer](Altium/)** · [Все девять плат в двух частях](Altium/#общий-архив) · [A8](Altium/Archives/ROSEL_A8_Altium.zip) · [B8](Altium/Archives/ROSEL_B8_Altium.zip) · [C8](Altium/Archives/ROSEL_C8_Altium.zip)
+
+В каждом проекте есть «Пульс», «Орбита» и «Спектр». Перед применением ECO откройте [инструкцию по проверке отдельной платы](Altium/#открытие-проекта). Проверка в самом Altium Designer ещё не выполнялась.
+
 [Gerber и сверловка всех девяти плат](docs/ROSEL_DS1040_PILOT.zip) · [Размеры 1:1](docs/ROSEL_1to1.pdf)
 
 **SW1 с фиксацией.** Установить красный [Connfly DS1040-01RN](https://www.chipdip.ru/product/ds1040-01rn-dip-pereklyuchatel-1pin-krasnyy-na-connfly-9000190948). ON включает подсветку, OFF отключает её. На A8 при подключении USB подсветка отключается независимо от положения SW1. Если оставить SW1 в ON, после отсоединения USB подсветка снова включится.

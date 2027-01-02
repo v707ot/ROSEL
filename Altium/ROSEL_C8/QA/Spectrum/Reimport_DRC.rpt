@@ -1,0 +1,189 @@
+** Drc report for test.kicad_pcb **
+** Created on 2027-01-02T10:50:47 **
+** Report includes: Errors, Warnings **
+
+** Found 57 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(163.3526 mm, 96.4291 mm): Footprint SR7
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(159.6261 mm, 124.2727 mm): Footprint SD12
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(131.8136 mm, 95.3691 mm): Footprint SD41
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(154.0636 mm, 87.8545 mm): Footprint SR5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(154.0636 mm, 124.2727 mm): Footprint SD47
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(128.3711 mm, 105.0036 mm): Footprint SR1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(148.5011 mm, 85.7345 mm): Footprint SD46
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(165.1886 mm, 114.6381 mm): Footprint SD43
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(170.7511 mm, 105.0036 mm): Footprint SD9
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(131.8136 mm, 114.6381 mm): Footprint SD15
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(138.4361 mm, 122.4367 mm): Footprint SR14
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(162.4074 mm, 90.5518 mm): Footprint SD42
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(162.5011 mm, 104.0036 mm): Footprint SSW1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(138.4361 mm, 87.5705 mm): Footprint SR4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(148.5011 mm, 87.8545 mm): Footprint SR46
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(154.9111 mm, 122.3336 mm): Footprint SR47
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(167.9699 mm, 100.1863 mm): Footprint SD8
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(166.4457 mm, 108.9409 mm): Footprint SR10
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(130.8683 mm, 108.7609 mm): Footprint SR16
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(126.2511 mm, 105.0036 mm): Footprint SD1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(165.1886 mm, 95.3691 mm): Footprint SD7
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(163.3526 mm, 113.5781 mm): Footprint SR43
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(142.0811 mm, 122.3336 mm): Footprint SR13
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(154.0636 mm, 85.7345 mm): Footprint SD5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(134.5949 mm, 119.4554 mm): Footprint SD44
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(142.9386 mm, 124.2727 mm): Footprint SD13
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(136.4546 mm, 119.1555 mm): Footprint SR44
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(142.0911 mm, 116.4636 mm): Footprint SC1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(129.0324 mm, 100.1863 mm): Footprint SD2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(142.0911 mm, 120.2336 mm): Footprint SR21
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(167.9699 mm, 109.8209 mm): Footprint SD10
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(133.2496 mm, 113.5781 mm): Footprint SR15
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(142.9386 mm, 85.7345 mm): Footprint SD45
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(168.6311 mm, 105.0036 mm): Footprint SR9
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(148.5011 mm, 124.2727 mm): Footprint SD48
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(160.5714 mm, 91.6118 mm): Footprint SR42
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(158.5661 mm, 122.4367 mm): Footprint SR12
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(148.5011 mm, 119.5036 mm): Footprint SU1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(166.4457 mm, 101.0663 mm): Footprint SR8
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(142.0911 mm, 118.3736 mm): Footprint SR22
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(158.5661 mm, 87.5705 mm): Footprint SR6
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(130.8683 mm, 101.2463 mm): Footprint SR2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(154.7711 mm, 118.4036 mm): Footprint SC2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(136.4308 mm, 91.6118 mm): Footprint SR3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(162.4074 mm, 119.4554 mm): Footprint SD11
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(133.6496 mm, 96.4291 mm): Footprint SR41
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(137.3761 mm, 124.2727 mm): Footprint SD14
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(137.3761 mm, 85.7345 mm): Footprint SD4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(159.6261 mm, 85.7345 mm): Footprint SD6
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(163.1011 mm, 110.1036 mm): Footprint SR31
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(129.0324 mm, 109.8209 mm): Footprint SD16
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(160.5714 mm, 118.3954 mm): Footprint SR11
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(138.9011 mm, 116.0636 mm): Footprint SC3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(142.9386 mm, 87.8545 mm): Footprint SR45
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(134.5949 mm, 90.5518 mm): Footprint SD3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(156.9011 mm, 115.0536 mm): Footprint SR48
+[lib_footprint_issues]: The current configuration does not include the footprint library 'C8'
+    Local override; warning
+    @(148.5011 mm, 105.0036 mm): Footprint SBT1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
